@@ -2,7 +2,7 @@
 
 Информация по проекту содержится в соответствующих страницах wiki.
 
-Проект использует базу данных [PostgreSQL](postgresql.org), фреймворки:  Spring и  Hibernate. 
+Проект использует базу данных [PostgreSQL](postgresql.org), Spring Framework и библиотеку Hibernate. 
 
 
 
