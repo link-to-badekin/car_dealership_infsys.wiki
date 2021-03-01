@@ -1,1 +1,8 @@
-Welcome to the car_dealership_infsys wiki!
+Добро пожаловать в репозиторий моего веб-приложения на Java!
+
+Информация по проекту содержится в соответствующих страницах wiki.
+
+Проект использует базу данных [PostgreSQL](postgresql.org), фреймворки:  Spring и  Hibernate. 
+
+
+
